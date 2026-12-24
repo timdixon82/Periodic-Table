@@ -15,9 +15,9 @@
     "@fontsource/nunito-sans": "^5.3.1",
     "@fontsource/rajdhani": "^5.3.1",
     "@fontsource/share-tech-mono": "^5.3.1",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "globals": "^17.15.0",
-    "html-validate": "^11.27.0",
+    "html-validate": "^11.29.0",
     "stylelint": "^18.2.0",
     "stylelint-config-standard": "^41.1.0",
     "vitest": "^5.1.2"
